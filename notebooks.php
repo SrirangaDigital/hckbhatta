@@ -6,7 +6,7 @@
 			<h1 style="font-size: 30px; color: #0C1D67;"> <b>Note Books <span  style="font-size: 20px;"> ( Hand Written )</span></b></h1><br />
 			<ul style="list-style-type:disc;">
 				<li><a href="<?php echo $base_url; ?>php/toc.php?vol=112&part=01">ಸ್ತೋತ್ರ ಮಾಲಾ </a></li> <br />
-				<li><a href="<?php echo $base_url; ?>php/toc.php?vol=001&part=01">Philosophes - Vol 3 </a></li> <br />
+				<li><a href="<?php echo $base_url; ?>php/toc.php?vol=001&part=01">Philosophers - Vol 3 </a></li> <br />
 				<li> Rigveda Samthta Vol 2 </li> <br />
 				<li><a href="<?php echo $base_url; ?>php/toc.php?vol=003&part=01"> ಶ್ರೀಮದ್ರಾಮಾಯಣ- ಬಾಲಕಂಡ ಮತ್ತು ಅಯೋಧ್ಯಾಕಾಂಡ </a></li> <br />
 				<li> <a href="<?php echo $base_url; ?>php/toc.php?vol=004&part=01">ಶ್ರೀ ಶಂಂಕರಾಚಾರ್ಯರ ಭಗವದ್ಗೀತಾಭಾಷ್ಯ </a></li> <br />
