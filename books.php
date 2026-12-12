@@ -93,7 +93,7 @@
 
 <?php include("inc/include_footer.php");?>
 
-<style>
+<!-- <style>
     
 ul.book-list {
     display: flex !important;
@@ -124,4 +124,68 @@ ul.book-list > li.book-card img {
     object-fit: contain;
 }
 
+</style> -->
+<style>
+.section-title {
+    font-size: 30px;
+    color: #0C1D67;
+    font-weight: bold;
+    margin: 40px 0 20px 15px;
+}
+
+ul.book-list {
+    display: flex !important;
+    flex-wrap: wrap !important; /* Allows cards to wrap on smaller screens */
+    justify-content: flex-start !important;
+    align-items: flex-start !important;
+    gap: 20px !important;
+    width: 100% !important;
+    padding: 0 15px !important;
+    margin: 0 0 40px 0 !important;
+    list-style: none !important;
+}
+
+ul.book-list > li.book-card {
+    flex: 0 1 220px !important; /* Allows shrinking if screen is tiny */
+    width: 220px !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+ul.book-list > li.book-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+ul.book-list > li.book-card h3 {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 576px) {
+    .section-title {
+        font-size: 22px;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    ul.book-list {
+        justify-content: center !important;
+        padding: 0 10px !important;
+    }
+
+    ul.book-list > li.book-card {
+        flex: 0 1 46% !important; /* Shows 2 books per row on mobile */
+        width: 46% !important;
+    }
+
+    ul.book-list > li.book-card img {
+        height: 180px; /* Slightly shorter images for mobile */
+    }
+}
 </style>
